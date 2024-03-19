@@ -13,5 +13,6 @@ The Online Appointment Booking System is a mobile application designed to stream
      * Forgot password functionality should allow users to reset their passwords via 
       email verification.
 ### 2. Search for Service Providers:
-* Clients should be able to search for service providers based on various criteria such as location, service type, availability, etc.
+    * Clients should be able to search for service providers based on various criteria 
+      such as location, service type, availability, etc.
 
