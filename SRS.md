@@ -20,7 +20,7 @@ The Online Appointment Booking System is a mobile application designed to stream
       *doctors should be able to set their availability schedules.
 3. Book Appointment
     * patients should be able to book appointments with available doctors by selecting a suitable time slot.
-    *doctors should receive notification of appointment requests and be able to accept or reject them
+    * doctors should receive notification of appointment requests and be able to accept or reject them
 4. Cancel/Reschedule Appointment
    *  patients should have the option to cancel or reschedule appointments within a specified timeframe.
    *doctors should be notified of appointment cancellations or rescheduling requests.
