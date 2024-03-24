@@ -12,7 +12,17 @@ The Online Appointment Booking System is a mobile application designed to stream
      * Passwords must be securely hashed and stored in the database.
      * Forgot password functionality should allow users to reset their passwords via 
       email verification.
-### 2. Search for Service Providers:
-    * Clients should be able to search for service providers based on various criteria 
-      such as location, service type, availability, etc.
-
+### 2.  Appointment Management
+1. Search for doctor
+     * patients should be able to search for doctors based on various criteria 
+2. View Availability
+     * patients should be able to view the availability schedule of doctors.
+      *Service providers should be able to set their availability schedules.
+3. Book Appointment
+    * patients should be able to book appointments with available doctors by selecting a suitable time slot.
+    *Service providers should receive notification of appointment requests and be able to accept or reject them
+4. Cancel/Reschedule Appointment
+   *  patients should have the option to cancel or reschedule appointments within a specified timeframe.
+   *Service providers should be notified of appointment cancellations or rescheduling requests.
+5. Appointment History
+   * Both clients and service providers should be able to view their past and upcoming appointments.
