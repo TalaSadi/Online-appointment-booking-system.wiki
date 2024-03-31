@@ -26,3 +26,7 @@ The Online Appointment Booking System is a mobile application designed to stream
    *doctors should be notified of appointment cancellations or rescheduling requests.
 5. Appointment History
    * Both patients and doctors should be able to view their past and upcoming appointments.
+### 3.Notification System
+
+1. In-App Notifications:
+     * patients should receive in-app notifications for real-time updates on appointment status changes, new messages, etc.
