@@ -31,3 +31,4 @@ The Online Appointment Booking System is a mobile application designed to stream
 1. In-App Notifications:
      * patients should receive in-app notifications for real-time updates on appointment status changes, new messages, etc.
 # Use Case Diagram
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/booking%20system%20usecase.PNG)
