@@ -5,7 +5,8 @@
 2. System Architecture
   * Component Diagram
   * Class Diagram
-  * Sequence Diagram
+  * Sequence Diagram:
+
 
 
 3. Design Patterns and principles
