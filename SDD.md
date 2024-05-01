@@ -25,7 +25,8 @@
  
     *  UI for Doctors:
 <img width="291" alt="Screenshot 2024-05-01 at 11 10 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/31bfc94c-ac08-4241-84fa-d768816c42cb">
-<img width="347" alt="Screenshot 2024-05-01 at 10 26 42 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/9e3eaa63-a424-4ec1-b709-731b4ecb38c2">
+<img width="291" alt="Screenshot 2024-05-01 at 11 24 30 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/0917a55b-f460-4303-939a-97d5531b66b9">
+
 <img width="291" alt="Screenshot 2024-05-01 at 11 12 05 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/b9d97ef3-eec5-40ca-86e0-0a27c34579ba">
 
 
@@ -33,7 +34,9 @@
 
     *  UI for Patients:
 <img width="291" alt="Screenshot 2024-05-01 at 11 10 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/99bd3d3c-6cfe-4e7b-a18a-4ab87cdf63df">
-<img width="347" alt="Screenshot 2024-05-01 at 10 27 29 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/898ba37e-c7af-4f68-a6e8-8444daf00d75">
+<img width="291" alt="Screenshot 2024-05-01 at 11 27 06 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/3249f28d-991a-48bc-961d-c0b419642aad">
+<img width="291" alt="Screenshot 2024-05-01 at 11 28 56 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e10761ea-f26d-4071-b69e-5078001b3e90">
+<img width="291" alt="Screenshot 2024-05-01 at 11 28 43 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/05f7b0a3-0018-478b-9bd9-c28e86944e8e">
 
 6. Dependencies
   * Calendrer API 
