@@ -31,7 +31,7 @@
 
     
 
-    *  UI for Patients: 
+    *  UI for Patients:
 <img width="291" alt="Screenshot 2024-05-01 at 11 10 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/99bd3d3c-6cfe-4e7b-a18a-4ab87cdf63df">
 <img width="347" alt="Screenshot 2024-05-01 at 10 27 29 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/898ba37e-c7af-4f68-a6e8-8444daf00d75">
 
