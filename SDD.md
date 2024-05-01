@@ -20,10 +20,11 @@
   * Wireframes
   * Navigation: [Navigations](https://www.figma.com/file/EtQyD3DSx4VJUEDnuWTHZ8/Doc-Project?type=design&node-id=0%3A1&mode=design&t=KuDS8fqZv8OnJEIc-1)
   * UI components 
-<img width="347" alt="Screenshot 2024-05-01 at 10 24 10 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/19a6f23c-aec6-415f-8196-a179375a3c59">  
-<img width="347" alt="Screenshot 2024-05-01 at 10 24 36 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/d5702be1-a1ef-4b3b-b9ce-bef768036819">
+
  
     *  UI for Doctors:
+<img width="347" alt="Screenshot 2024-05-01 at 10 24 10 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/19a6f23c-aec6-415f-8196-a179375a3c59">  
+<img width="347" alt="Screenshot 2024-05-01 at 10 24 36 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/d5702be1-a1ef-4b3b-b9ce-bef768036819">
 <img width="291" alt="Screenshot 2024-05-01 at 11 10 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/31bfc94c-ac08-4241-84fa-d768816c42cb">
 <img width="291" alt="Screenshot 2024-05-01 at 11 24 30 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/0917a55b-f460-4303-939a-97d5531b66b9">
 
@@ -41,6 +42,8 @@
 
 
     *  UI for Patients:
+<img width="347" alt="Screenshot 2024-05-01 at 10 24 10 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/19a6f23c-aec6-415f-8196-a179375a3c59">  
+<img width="347" alt="Screenshot 2024-05-01 at 10 24 36 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/d5702be1-a1ef-4b3b-b9ce-bef768036819">
 <img width="291" alt="Screenshot 2024-05-01 at 11 10 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/99bd3d3c-6cfe-4e7b-a18a-4ab87cdf63df">
 <img width="291" alt="Screenshot 2024-05-01 at 11 27 06 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/3249f28d-991a-48bc-961d-c0b419642aad">
 <img width="291" alt="Screenshot 2024-05-01 at 11 28 56 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e10761ea-f26d-4071-b69e-5078001b3e90">
