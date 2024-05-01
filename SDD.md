@@ -6,7 +6,7 @@
   * Component Diagram
   * Class Diagram
   * Sequence Diagram:
-
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq.PNG)
 
 
 3. Design Patterns and principles
