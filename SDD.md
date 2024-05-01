@@ -21,5 +21,5 @@
   * UI components 
 
 6. Dependencies
-  *Calendrer API 
+  * Calendrer API 
  
