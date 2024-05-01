@@ -40,6 +40,7 @@
 <img width="291" alt="Screenshot 2024-05-01 at 11 30 08 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/0b5f7074-9743-4b98-a84d-5753324f3f94">
 <img width="291" alt="Screenshot 2024-05-01 at 11 30 40 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/afb82583-f50d-429e-a1ae-ee60fe427156">
 <img width="291" alt="Screenshot 2024-05-01 at 11 31 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/88752377-1b0b-42c5-8709-80a14515c4c1">
+<img width="291" alt="Screenshot 2024-05-01 at 11 31 57 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/3718c6b5-5f5a-497e-b3e3-20d298b7f8c0">
 
 
 6. Dependencies
