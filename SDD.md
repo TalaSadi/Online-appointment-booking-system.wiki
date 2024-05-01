@@ -18,7 +18,7 @@
 
 5. User Interface Design
   * Wireframes
-  * Navigation
+  * Navigation: [Navigations](https://www.figma.com/file/EtQyD3DSx4VJUEDnuWTHZ8/Doc-Project?type=design&node-id=0%3A1&mode=design&t=KuDS8fqZv8OnJEIc-1)
   * UI components 
 
 6. Dependencies
