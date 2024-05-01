@@ -28,9 +28,17 @@
 <img width="291" alt="Screenshot 2024-05-01 at 11 24 30 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/0917a55b-f460-4303-939a-97d5531b66b9">
 
 <img width="291" alt="Screenshot 2024-05-01 at 11 12 05 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/b9d97ef3-eec5-40ca-86e0-0a27c34579ba">
+<img width="291" alt="Screenshot 2024-05-01 at 11 28 56 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/f2493d42-1ca3-4b4e-b3d7-36d88c7754d9">
+<img width="291" alt="Screenshot 2024-05-01 at 11 32 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/c487c289-6a8d-49cf-8c81-10a4bfc21e0d">
+<img width="291" alt="Screenshot 2024-05-01 at 11 33 45 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/6e4ed34f-6804-428e-8411-bafd4b24a1db">
+<img width="291" alt="Screenshot 2024-05-01 at 11 33 55 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e453740d-620f-4a9d-b3da-7311121880dc">
+<img width="291" alt="Screenshot 2024-05-01 at 11 34 06 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/12af4314-ce87-4d90-a920-27b61f47d893">
+<img width="291" alt="Screenshot 2024-05-01 at 11 34 26 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5b13aa4f-c318-46c6-a479-41511eac2ad8">
+<img width="291" alt="Screenshot 2024-05-01 at 11 34 40 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/bb8348e7-61c3-4011-8233-e8827be3a5a1">
+<img width="291" alt="Screenshot 2024-05-01 at 11 35 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/049f4dc7-fec3-45c9-add0-1811a587189b">
+<img width="291" alt="Screenshot 2024-05-01 at 11 35 17 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/36043206-a745-41fa-8051-57f81443dec9">
 
 
-    
 
     *  UI for Patients:
 <img width="291" alt="Screenshot 2024-05-01 at 11 10 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/99bd3d3c-6cfe-4e7b-a18a-4ab87cdf63df">
