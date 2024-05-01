@@ -7,13 +7,18 @@
   * Class Diagram
   * Sequence Diagram
 
+
 3. Design Patterns and principles
+
 
 4. Data Design
   * ERD
 
 5. User Interface Design
   * Wireframes
-  *Navigation
-  *UI components 
+  * Navigation
+  * UI components 
+
+6. Dependencies
+  *Calendrer API 
  
