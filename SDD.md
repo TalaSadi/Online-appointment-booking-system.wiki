@@ -6,6 +6,7 @@
   * Component Diagram
   * Class Diagram
   * Sequence Diagram:
+
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq2.PNG)
 
 
