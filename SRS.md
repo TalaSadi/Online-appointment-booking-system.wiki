@@ -14,8 +14,21 @@
 # Introduction:
 The Online Appointment Booking System is a mobile application designed to streamline the process of scheduling appointments between doctors and patients. This system aims to provide a convenient and efficient platform for users to manage their appointments, reducing manual efforts and enhancing accessibility. 
 
+
 ***
 
+#  Stakeholders Information
+* Doctors: 
+* Patients:
+
+***
+# Context Diagram
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/contest.PNG)
+***
+# Use Case Diagram
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/useCase2.PNG)
+
+***
 #  Functional Requirements
 ### 1. User Registration and Authentication
  1. Registration:
@@ -46,14 +59,6 @@ The Online Appointment Booking System is a mobile application designed to stream
 1. In-App Notifications:
      * patients should receive in-app notifications for real-time updates on appointment status changes, new messages, etc.
 
-***
-
-#  Stakeholders Information
-* Doctors: 
-* Patients:
-
-***
-# Use Cases:
 
 
 ***
@@ -61,21 +66,12 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 
 ***
-# Constrains:
+# System Constrains:
 
 
-***
-# Assumptions:
 
 
-***
-# Initial Project Plan:
 
 
-***
-# Use Case Diagram
-![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/useCase2.PNG)
 
-# Context Diagram
-![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/contest.PNG)
 
