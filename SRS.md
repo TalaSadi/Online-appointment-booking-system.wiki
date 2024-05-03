@@ -1,19 +1,14 @@
 # Online Appointment Booking System
 # Table Of Contents:
-|Introduction||
----|---|
+|Title|link|
+|---|---|
+|Introduction|text|
 |Stakeholders Information|text2|
-|---|---|
 |Context|text2|
-|---|---|
 |Use Case Diagrams and Specifications|text2|
-|---|---|
 |Functional Requirements|text2|
-|---|---|
 |Quality Attributes|text2|
-|---|---|
 |System Constrains|text2|
-|---|---|
 
 
 # Introduction:
