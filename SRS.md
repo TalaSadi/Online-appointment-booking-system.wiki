@@ -1,4 +1,6 @@
 # Online Appointment Booking System
+# Table Of Contents:
+
 # Introduction:
 The Online Appointment Booking System is a mobile application designed to streamline the process of scheduling appointments between doctors and patients. This system aims to provide a convenient and efficient platform for users to manage their appointments, reducing manual efforts and enhancing accessibility. 
 
