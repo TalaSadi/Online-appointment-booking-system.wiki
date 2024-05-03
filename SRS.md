@@ -1,5 +1,20 @@
 # Online Appointment Booking System
 # Table Of Contents:
+|Introduction||
+---|---|
+|Stakeholders Information|text2|
+|---|---|
+|Context|text2|
+|---|---|
+|Use Case Diagrams and Specifications|text2|
+|---|---|
+|Functional Requirements|text2|
+|---|---|
+|Quality Attributes|text2|
+|---|---|
+|System Constrains|text2|
+|---|---|
+
 
 # Introduction:
 The Online Appointment Booking System is a mobile application designed to streamline the process of scheduling appointments between doctors and patients. This system aims to provide a convenient and efficient platform for users to manage their appointments, reducing manual efforts and enhancing accessibility. 
@@ -38,7 +53,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 ***
 
-#  Actors/Roles 
+#  Stakeholders Information
 * Doctors: 
 * Patients:
 
