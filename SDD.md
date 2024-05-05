@@ -21,7 +21,7 @@
   * Navigation: [Navigations](https://www.figma.com/file/EtQyD3DSx4VJUEDnuWTHZ8/Doc-Project?type=design&node-id=0%3A1&mode=design&t=KuDS8fqZv8OnJEIc-1)
   * UI components 
   
-    1.  **UI for Doctors**
+    1. ##  **UI for Doctors**
 
 <img width="291" alt="Screenshot 2024-05-01 at 11 48 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/f06544c9-d532-4fb2-ac6e-e71e355ef47d">
 <img width="291" alt="Screenshot 2024-05-01 at 11 48 08 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/318e4ceb-c3bd-4ef6-9b68-d043f1599f06">
@@ -45,7 +45,7 @@
 
 
 
-   2. **UI for Patients**
+   2. ## **UI for Patients**
 
 
 <img width="291" alt="Screenshot 2024-05-01 at 11 48 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e077db7f-6ade-41be-9605-02934981887b">
