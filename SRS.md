@@ -31,7 +31,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 ***
 # Use Case Diagram
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/useCase2.PNG)
-
+# Use Case Specification
 ***
 #  Functional Requirements
 ### 1. User Registration and Authentication
