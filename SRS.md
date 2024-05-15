@@ -67,7 +67,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 ***
 # Quality Attributes:
-
+1. Availability
 
 ***
 # System Constrains:
