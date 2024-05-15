@@ -31,6 +31,16 @@ The Online Appointment Booking System is a mobile application designed to stream
 # Use Case Diagram
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/useCase2.PNG)
 # Use Case Specification
+ Sign Up | Description |
+|------------------|-------------|
+| ID               | UC01        |
+| Brief Description| Patient creates a new account |
+| Primary Actor    | Patient     |
+| Secondary Actor  | N/A         |
+| Precondition     | N/A         |
+| Main Flow        | 1. Patient accesses the Sign Up page<br>2. Patient enters personal information and selects a username and password<br>3. System verifies the information and creates the new account |
+| Postcondition    | Patient has a new account and can log in to the Appointments Booking System |
+| Alternative Flow | 1. Patient enters invalid information and receives an error message<br>2. Patient decides not to complete the sign up process |
 
 #  Functional Requirements
 ### 1. User Registration and Authentication
