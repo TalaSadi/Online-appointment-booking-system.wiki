@@ -33,7 +33,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 # Use Case Specification
  Sign Up | Description |
 |------------------|-------------|
-| ID               | UC01        |
+| ID               | 01        |
 | Brief Description| Patient creates a new account |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -44,7 +44,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 | Login  | Description |
 |------------------|-------------|
-| ID               | UC02        |
+| ID               | 02        |
 | Brief Description| Patient accesses their account |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
