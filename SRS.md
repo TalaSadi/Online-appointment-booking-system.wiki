@@ -67,8 +67,8 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 ***
 # Quality Attributes:
-1. Availability
-
+**Availability**
+Availability ensures that customers can access the booking system whenever they need to schedule appointments. In today's fast-paced world, customers expect round-the-clock access to services, and any downtime or unavailability can lead to frustration and loss of business.
 ***
 # System Constrains:
 **ISO 22301:**
