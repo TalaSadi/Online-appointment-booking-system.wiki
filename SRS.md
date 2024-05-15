@@ -31,9 +31,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 # Use Case Diagram
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/useCase2.PNG)
 # Use Case Specification
-| Sign Up | Description |
+|  | Description |
 |------------------|-------------|
 | ID               | 01        |
+| Name | Sign Up |
 | Brief Description| Patient creates a new account |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -42,9 +43,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Patient has a new account and can log in to the Appointments Booking System |
 | Alternative Flow | 1. Patient enters invalid information and receives an error message<br>2. Patient decides not to complete the sign up process |
 
-| Login | Description |
+| | Description |
 |------------------|-------------|
 | ID               | 02        |
+| Name | Login  |
 | Brief Description| Patient accesses their account |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -53,9 +55,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Patient is logged in and can use the Appointments Booking System |
 | Alternative Flow | 1. Patient enters invalid information and receives an error message<br>2. Patient decides not to complete the log in process |
 
-| Choose Doctor Use Case | Description |
+| | Description |
 |------------------|-------------|
 | ID               | 03       |
+| Name | Choose Doctor Use Case  |
 | Brief Description| Patient selects a doctor for an appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -64,9 +67,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Patient has selected a doctor and can reserve an appointment |
 | Alternative Flow | 1. Patient decides not to select a doctor |
 
-| View Appointment  | Description |
+|  | Description |
 |------------------|-------------|
 | ID               | 04        |
+| Name | View Appointment  |
 | Brief Description| Patient views the details of a specific appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -75,9 +79,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Patient has viewed the details of the selected appointment |
 | Alternative Flow | 1. Patient decides not to view the appointment details |
 
-|Reserve Appointment | Description |
+| | Description |
 |------------------|-------------|
 | ID               | 05       |
+| Name | Reserve Appointment  |
 | Brief Description| Patient reserves a specific appointment time with a doctor |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -86,9 +91,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Patient has reserved the selected appointment time and it is visible in their calendar |
 | Alternative Flow | 1. Patient decides not to reserve the appointment time |
 
-| Rate Doctor | Description |
+|  | Description |
 |------------------|-------------|
 | ID               | 06        |
+| Name | Rate Doctor  |
 | Brief Description| Patient rates a doctor after an appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -97,9 +103,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Doctor's rating has been updated based on the patient's feedback |
 | Alternative Flow | 1. Patient decides not to rate the doctor |
 
-| Cancel Appointment  | Description |
+| | Description |
 |------------------|-------------|
 | ID               | 07        |
+| Name |  Cancel Appointment   |
 | Brief Description| Patient cancels a reserved appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -108,9 +115,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Appointment is removed from the patient's calendar and is available for other patients to reserve |
 | Alternative Flow | 1. Patient decides not to cancel the appointment |
 
-| View Appointment Status  | Description |
+| | Description |
 |------------------|-------------|
 | ID               | 08       |
+| Name |   View Appointment Status    |
 | Brief Description| Patient views the status of a specific appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
