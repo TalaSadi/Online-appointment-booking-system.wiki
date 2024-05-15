@@ -58,7 +58,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 | | Description |
 |------------------|-------------|
 | ID               | 03       |
-| Name | Choose Doctor Use Case  |
+| Name | Choose Doctor   |
 | Brief Description| Patient selects a doctor for an appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
