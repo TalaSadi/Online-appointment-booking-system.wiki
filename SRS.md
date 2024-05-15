@@ -109,7 +109,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Name |  Cancel Appointment   |
 | Brief Description| Patient cancels a reserved appointment |
 | Primary Actor    | Patient     |
-| Secondary Actor  | N/A         |
+| Secondary Actor  | Doctor        |
 | Precondition     | Patient is logged in to the Appointments Booking System and has reserved appointments |
 | Main Flow        | 1. Patient accesses the list of their appointments<br>2. Patient selects a specific appointment and cancels it |
 | Postcondition    | Appointment is removed from the patient's calendar and is available for other patients to reserve |
