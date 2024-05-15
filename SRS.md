@@ -71,11 +71,11 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 ***
 # System Constrains:
-* **ISO 13485** 
-is an international standard that specifies requirements for a quality management system (QMS) specific to the medical devices industry. It outlines the necessary processes and controls that an organization involved in the design, development, production, installation, and servicing of medical devices should have in place to ensure compliance with regulatory requirements and the delivery of safe and effective products.
+**ISO 22301:**
+provides requirements for establishing, implementing, maintaining, and continually improving a business continuity management system (BCMS). Availability of critical processes and resources is a fundamental aspect of business continuity planning, and ISO 22301 addresses this within the broader context of organizational resilience.
 
-
-
+**ISO/IEC 20000:**
+Information technology - Service management: This standard specifies requirements for an organization to establish, implement, maintain, and continually improve an IT service management system. Availability management is one of the key processes defined within this standard, focusing on ensuring that IT services are available when needed to meet business requirements.
 
 
 
