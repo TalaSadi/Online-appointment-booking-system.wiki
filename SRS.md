@@ -42,6 +42,17 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Patient has a new account and can log in to the Appointments Booking System |
 | Alternative Flow | 1. Patient enters invalid information and receives an error message<br>2. Patient decides not to complete the sign up process |
 
+| Login  | Description |
+|------------------|-------------|
+| ID               | UC02        |
+| Brief Description| Patient accesses their account |
+| Primary Actor    | Patient     |
+| Secondary Actor  | N/A         |
+| Precondition     | Patient has a valid account |
+| Main Flow        | 1. Patient accesses the Log In page<br>2. Patient enters their username and password<br>3. System verifies the information and grants access to the account |
+| Postcondition    | Patient is logged in and can use the Appointments Booking System |
+| Alternative Flow | 1. Patient enters invalid information and receives an error message<br>2. Patient decides not to complete the log in process |
+
 #  Functional Requirements
 ### 1. User Registration and Authentication
  1. Registration:
