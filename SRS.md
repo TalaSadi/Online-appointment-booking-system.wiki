@@ -31,7 +31,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 # Use Case Diagram
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/useCase2.PNG)
 # Use Case Specification
- Sign Up | Description |
+| Sign Up | Description |
 |------------------|-------------|
 | ID               | 01        |
 | Brief Description| Patient creates a new account |
@@ -42,7 +42,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Patient has a new account and can log in to the Appointments Booking System |
 | Alternative Flow | 1. Patient enters invalid information and receives an error message<br>2. Patient decides not to complete the sign up process |
 
-| Login  | Description |
+| Login | Description |
 |------------------|-------------|
 | ID               | 02        |
 | Brief Description| Patient accesses their account |
@@ -55,7 +55,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 | Choose Doctor Use Case | Description |
 |------------------|-------------|
-| ID               | UC04        |
+| ID               | 03       |
 | Brief Description| Patient selects a doctor for an appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
@@ -64,6 +64,60 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Patient has selected a doctor and can reserve an appointment |
 | Alternative Flow | 1. Patient decides not to select a doctor |
 
+| View Appointment  | Description |
+|------------------|-------------|
+| ID               | 04        |
+| Brief Description| Patient views the details of a specific appointment |
+| Primary Actor    | Patient     |
+| Secondary Actor  | N/A         |
+| Precondition     | Patient is logged in to the Appointments Booking System and has at least one appointment |
+| Main Flow        | 1. Patient accesses the list of their appointments<br>2. Patient selects a specific appointment and views its details |
+| Postcondition    | Patient has viewed the details of the selected appointment |
+| Alternative Flow | 1. Patient decides not to view the appointment details |
+
+|Reserve Appointment | Description |
+|------------------|-------------|
+| ID               | 05       |
+| Brief Description| Patient reserves a specific appointment time with a doctor |
+| Primary Actor    | Patient     |
+| Secondary Actor  | N/A         |
+| Precondition     | Patient is logged in to the Appointments Booking System and has selected a doctor |
+| Main Flow        | 1. Patient views the available appointments for the selected doctor<br>2. Patient selects a specific appointment time and reserves it |
+| Postcondition    | Patient has reserved the selected appointment time and it is visible in their calendar |
+| Alternative Flow | 1. Patient decides not to reserve the appointment time |
+
+| Rate Doctor | Description |
+|------------------|-------------|
+| ID               | 06        |
+| Brief Description| Patient rates a doctor after an appointment |
+| Primary Actor    | Patient     |
+| Secondary Actor  | N/A         |
+| Precondition     | Patient is logged in to the Appointments Booking System and has had an appointment with a doctor |
+| Main Flow        | 1. Patient accesses the list of their appointments<br>2. Patient selects a specific appointment and rates the doctor |
+| Postcondition    | Doctor's rating has been updated based on the patient's feedback |
+| Alternative Flow | 1. Patient decides not to rate the doctor |
+
+| Cancel Appointment  | Description |
+|------------------|-------------|
+| ID               | 07        |
+| Brief Description| Patient cancels a reserved appointment |
+| Primary Actor    | Patient     |
+| Secondary Actor  | N/A         |
+| Precondition     | Patient is logged in to the Appointments Booking System and has reserved appointments |
+| Main Flow        | 1. Patient accesses the list of their appointments<br>2. Patient selects a specific appointment and cancels it |
+| Postcondition    | Appointment is removed from the patient's calendar and is available for other patients to reserve |
+| Alternative Flow | 1. Patient decides not to cancel the appointment |
+
+| View Appointment Status  | Description |
+|------------------|-------------|
+| ID               | UC09        |
+| Brief Description| Patient views the status of a specific appointment |
+| Primary Actor    | Patient     |
+| Secondary Actor  | N/A         |
+| Precondition     | Patient is logged in to the Appointments Booking System and has at least one appointment |
+| Main Flow        | 1. Patient accesses the list of their appointments<br>2. Patient selects a specific appointment and views its status |
+| Postcondition    | Patient has viewed the status of the selected appointment |
+| Alternative Flow | 1. Patient decides not to view the appointment status |
 #  Functional Requirements
 ### 1. User Registration and Authentication
  1. Registration:
