@@ -21,8 +21,8 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 
 #  Stakeholders Information
-* Doctors: 
-* Patients:
+* Doctors: professionals offering medical services or consultations. 
+* Patients: Individuals seeking medical services or consultations.
 
 
 # Context Diagram
@@ -64,7 +64,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 # Quality Attributes:
 **Availability**
-Availability ensures that customers can access the booking system whenever they need to schedule appointments. In today's fast-paced world, customers expect round-the-clock access to services, and any downtime or unavailability can lead to frustration and loss of business.
+ ensures that customers can access the booking system whenever they need to schedule appointments. In today's fast-paced world, customers expect round-the-clock access to services, and any downtime or unavailability can lead to frustration and loss of business.
 
 # System Constrains:
 **ISO 22301:**
