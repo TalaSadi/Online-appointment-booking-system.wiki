@@ -71,7 +71,8 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 ***
 # System Constrains:
-
+* **ISO 13485** 
+is an international standard that specifies requirements for a quality management system (QMS) specific to the medical devices industry. It outlines the necessary processes and controls that an organization involved in the design, development, production, installation, and servicing of medical devices should have in place to ensure compliance with regulatory requirements and the delivery of safe and effective products.
 
 
 
