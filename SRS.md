@@ -110,7 +110,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 | View Appointment Status  | Description |
 |------------------|-------------|
-| ID               | UC08       |
+| ID               | 08       |
 | Brief Description| Patient views the status of a specific appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
