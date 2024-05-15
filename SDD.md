@@ -1,8 +1,8 @@
-1. Introduction
+#  Introduction
   * purpose
   * scope
 
-2. System Architecture
+# System Architecture
   * Component Diagram
   * Class Diagram
   * Sequence Diagram:
@@ -10,13 +10,13 @@
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq2.PNG)
 
 
-3. Design Patterns and principles
+# Design Patterns and principles
 
 
-4. Data Design
+ # Data Design
   * ERD
 
-5. User Interface Design
+#  User Interface Design
   * Wireframes
   * Navigation: [Navigations](https://www.figma.com/file/EtQyD3DSx4VJUEDnuWTHZ8/Doc-Project?type=design&node-id=0%3A1&mode=design&t=KuDS8fqZv8OnJEIc-1)
   * UI components 
@@ -62,6 +62,6 @@
 <img width="291" alt="Screenshot 2024-05-01 at 11 31 57 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/3718c6b5-5f5a-497e-b3e3-20d298b7f8c0">
 
 
-6. Dependencies
+#  Dependencies
   * Calendrer API 
  
