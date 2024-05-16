@@ -70,7 +70,7 @@ Spare (cold spare). Cold sparing refers to a configuration in which redundant sp
 
 
 #  Dependencies
-* Calendrer API:
+****Calendrer API:****
 
  **Examples**
 
