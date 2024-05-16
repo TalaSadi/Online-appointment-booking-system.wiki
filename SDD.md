@@ -4,6 +4,7 @@
 
 # System Architecture
   * Component Diagram
+
   * Class Diagram
   * Sequence Diagram:
 
