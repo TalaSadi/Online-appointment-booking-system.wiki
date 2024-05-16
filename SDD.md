@@ -4,7 +4,7 @@
 
 # System Architecture
   * Component Diagram
-![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-16%20at%204.08.58%20PM.jpeg)
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-16%20at%204.12.36%20PM.jpeg)
 
   * Class Diagram
   * Sequence Diagram:
