@@ -25,15 +25,12 @@ Spare (cold spare). Cold sparing refers to a configuration in which redundant sp
 
 #  User Interface Design
   * Wireframes
-<img width="608" alt="Screenshot 2024-05-17 at 4 37 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/297decc8-59e2-4cc9-9f09-cd17764f3045"> 
-<img width="608" alt="Screenshot 2024-05-17 at 4 38 13 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/3ad33f55-ca20-4388-9a88-8f2ece185d0d">
-<img width="608" alt="Screenshot 2024-05-17 at 4 38 30 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/59b4827b-a542-4d2f-91af-58b4454c924b">
-<img width="608" alt="Screenshot 2024-05-17 at 4 38 39 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/34aabebe-1e78-4ceb-94aa-7cb56bf4eca5">
-<img width="608" alt="Screenshot 2024-05-17 at 4 38 47 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/adadff2b-1869-47fa-91fe-75055886d0ac">
-<img width="608" alt="Screenshot 2024-05-17 at 4 39 13 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e70ab1d7-8232-4ff3-9a15-5fd8e9974fbe">
-<img width="608" alt="Screenshot 2024-05-17 at 4 39 28 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/44e0d749-563f-4bdd-ae57-4e3e69b854f6">
-<img width="485" alt="Screenshot 2024-05-17 at 4 39 39 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/57921161-4c32-4e5e-84e4-b97c994ea716">
-<img width="578" alt="Screenshot 2024-05-17 at 4 39 52 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/b8fcd421-664c-4c02-bd34-4a2e4a760f10">
+<img width="448" alt="Screenshot 2024-05-18 at 10 19 01 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/c2fd1c5b-8eee-4343-9ced-1eaf048e72d5">
+<img width="488" alt="Screenshot 2024-05-18 at 10 22 08 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/b312ba8a-4f65-4075-b40f-b0c7d461547b">
+<img width="488" alt="Screenshot 2024-05-18 at 10 29 44 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/f912b32a-44f1-4c87-8f65-782d14159f31">
+
+<img width="582" alt="Screenshot 2024-05-17 at 4 40 46 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/9d15f4d9-e7a8-411c-8787-97260c86284b">
+
 * UI components 
     1. ##  **UI for Doctors**
 
