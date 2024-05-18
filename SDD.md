@@ -1,6 +1,16 @@
 #  Introduction
-  * purpose
-  * scope
+  * purpose:
+The purpose of an online appointment booking system is to facilitate the easy and efficient scheduling of appointments by allowing patients  to book services online, thus improving convenience and accessibility. It aims to enhance the patient  experience, reduce administrative burdens, decrease no-shows through automated reminders, and optimize the overall management of appointments for Doctors . 
+
+  * scope:
+The scope of an online appointment booking system includes streamlining the scheduling process for Doctors  and patients , reducing administrative workload, minimizing no-shows with automated reminders, offering 24/7 accessibility for bookings, and integrating with various calendar and management tools to enhance overall efficiency and customer satisfaction.
+
+
+
+
+
+
+
 
 # System Architecture
   * Component Diagram
