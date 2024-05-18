@@ -19,7 +19,7 @@ The scope of an online appointment booking system includes streamlining the sche
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-16%20at%204.12.36%20PM.jpeg)
 
   * Class Diagram
-![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/Screenshot%20(134).png)
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/class.png)
   * Sequence Diagram:
 
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq2.PNG)
