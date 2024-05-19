@@ -11,6 +11,8 @@ Individuals who need to book appointments with healthcare providers. The guide w
 Healthcare providers who use the system to manage their appointment schedules. The guide will assist them in setting up their availability, handling appointments, and utilizing any additional tools provided by the system.
 
 
+# User Interface Overview
+
 # Features and Functionality
 
 
