@@ -16,8 +16,6 @@ Healthcare providers who use the system to manage their appointment schedules. T
 # Features and Functionality
 
 
-# Data input and Output
-
 
 # Troubleshooting and FAQs
 
