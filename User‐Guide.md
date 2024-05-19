@@ -71,3 +71,4 @@ Business Hours:
    **-Friday: Closed**
 
 # Glossary
+  **ISO**: "International Organization for Standardization
