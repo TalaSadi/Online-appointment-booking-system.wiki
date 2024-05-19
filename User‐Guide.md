@@ -65,8 +65,8 @@ Reach out to our support team via email at** support@Yahoo.com**. We aim to resp
 Phone Support:**06 458783**
 
 Business Hours:
-**Sunday to Saturday: 9:00 AM to 5:00 PM (local time)**
+  **Sunday to Saturday: 9:00 AM to 5:00 PM (local time)**
 
-**Friday: Closed**
+  **Friday: Closed**
 
 # Glossary
