@@ -17,7 +17,7 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 # Troubleshooting and FAQs
- ** 1. How do I register for an account?**
+ **1. How do I register for an account?**
     To register for an account
 
 1.  install the Application 
@@ -25,7 +25,7 @@ Healthcare providers who use the system to manage their appointment schedules. T
 3. fill in the required personal information, (such as your name, email 
  address, phone number, and create a password).
 
- ** 2.How do I book an appointment?**
+ 2.How do I book an appointment?
 (checkkkkkkkkkkkkkkk++ referred above+linkkk)
  1. Log in into your account
  2. navigate to the appointment booking section.
