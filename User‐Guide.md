@@ -60,5 +60,13 @@ Answer: Use the search function on the booking page to find a specific doctor by
 **Manage Appointments:** Doctors can view, confirm, reschedule, or cancel appointments. They can also send notifications to patients.
 
 # Support and Contact Info
+Email Support:
+
+Reach out to our support team via email at** support@Yahoo.com**. We aim to respond to all inquiries promptly during our business hours.
+Phone Support:**06 458783**
+
+Business Hours:
+**Sunday to Saturday: 9:00 AM to 5:00 PM (local time)**
+**Friday: Closed**
 
 # Glossary
