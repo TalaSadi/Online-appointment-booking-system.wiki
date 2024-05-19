@@ -10,7 +10,6 @@ Individuals who need to book appointments with healthcare providers. The guide w
   2. Doctors:
 Healthcare providers who use the system to manage their appointment schedules. The guide will assist them in setting up their availability, handling appointments, and utilizing any additional tools provided by the system.
 
-
 # User Interface Overview
 
 # Features and Functionality
@@ -18,15 +17,15 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 # Troubleshooting and FAQs
- ## 1. How do I register for an account?
-  ## To register for an account
+ ** 1. How do I register for an account?**
+    To register for an account
 
 1.  install the Application 
 2. press on sign up 
 3. fill in the required personal information, (such as your name, email 
  address, phone number, and create a password).
 
-## 2.How do I book an appointment?
+ ** 2.How do I book an appointment?**
 (checkkkkkkkkkkkkkkk++ referred above+linkkk)
  1. Log in into your account
  2. navigate to the appointment booking section.
