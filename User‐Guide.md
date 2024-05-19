@@ -61,7 +61,7 @@ Answer: Use the search function on the booking page to find a specific doctor by
 # Support and Contact Info
 Email Support:
 
-Reach out to our support team via email at** support@Yahoo.com**. We aim to respond to all inquiries promptly during our business hours.
+Reach out to our support team via email at support@Yahoo.com. We aim to respond to all inquiries promptly during our business hours.
 Phone Support:**06 458783**
 
 Business Hours:
