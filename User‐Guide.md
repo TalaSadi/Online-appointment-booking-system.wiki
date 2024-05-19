@@ -66,8 +66,8 @@ Phone Support:**06 458783**
 
 Business Hours:
 
-   **Sunday to Saturday: 9:00 AM to 5:00 PM (local time)**
+   **-Sunday to Saturday: 9:00 AM to 5:00 PM (local time)**
 
-   **Friday: Closed**
+   **-Friday: Closed**
 
 # Glossary
