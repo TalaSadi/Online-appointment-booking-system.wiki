@@ -87,12 +87,6 @@ Spare (cold spare). Cold sparing refers to a configuration in which redundant sp
 #  Dependencies
 Calendrer API:
 
- **Examples**
+The Google Calendar API is a RESTful API that can be accessed through explicit HTTP calls or using the Google Client Libraries. The API exposes most of the features available in the Google Calendar Web interface.
 
- **Status and Errors**
-
- **Authentication**
-
- **HTTP Requests**
-
- **Quotas and Limit Requests**
++link
