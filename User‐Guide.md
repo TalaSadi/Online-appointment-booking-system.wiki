@@ -194,17 +194,7 @@ or you can press see all to see all doctors.
 
 <img width="332" alt="Screenshot 2024-05-20 at 8 51 34 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/2e144d49-9960-46d4-8194-04c2ad230ed9">
 
-<img width="341" alt="Screenshot 2024-05-20 at 12 40 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/ba38981f-dd6f-4c9f-8b8e-8404023dc740">
 
-<img width="332" alt="Screenshot 2024-05-20 at 8 55 55 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e585e47f-c851-4b8d-8e05-5bcbb8be7c9b">
-
-<img width="332" alt="Screenshot 2024-05-20 at 8 56 43 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/1da7219c-2ec1-4831-a5cf-a850e909ef49">
-
-<img width="332" alt="Screenshot 2024-05-20 at 8 56 53 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/1f64cce5-90f4-42af-8086-3caf1b3fd7a5">
-
-<img width="332" alt="Screenshot 2024-05-20 at 8 57 04 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/4ea3f24e-2f6a-4591-aec6-400e4520d46f">
-
-<img width="332" alt="Screenshot 2024-05-20 at 8 57 14 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/fe93b966-e7c2-40bc-a42d-a5193e188abd">
 
 
 
