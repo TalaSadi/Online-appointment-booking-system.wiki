@@ -29,8 +29,7 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 3. After you finish press Next
-<img width="341" alt="Screenshot 2024-05-20 at 12 33 09 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/ef1952d9-f490-450e-95a3-9df50c62bf07">
-
+<img width="207" alt="Screenshot 2024-05-20 at 10 44 10 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/825d8842-077f-409e-bcdb-e0104de4bd40">
 
 4. Enter your medical Information  
 <img width="291" alt="Screenshot 2024-05-01 at 11 12 05 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/4e5ac983-0b45-4a30-9695-c8c981c7dfbf">
