@@ -99,6 +99,13 @@ or you can press see all to see all doctors.
 
 3.Press on Login
 
+## How to view past/upcoming appointments?
+1. make sure you have an account 
+
+2. Login
+
+3. Press on upcoming appointments
+
 ##  How to cancel appointment?
 1. make sure you have an account 
 
@@ -109,8 +116,6 @@ or you can press see all to see all doctors.
 4. Press cancel on the chosen appointment
 
 5. Verification message will appear, press yes
-
-## How to view past/upcoming appointments?
 
 
 
