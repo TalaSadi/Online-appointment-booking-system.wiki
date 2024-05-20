@@ -13,6 +13,8 @@ Healthcare providers who use the system to manage their appointment schedules. T
 # User Interface Overview
 
 # Features and Functionality
+## How to Sign Up:
+1. Click on Sign Up button
 
 
 
