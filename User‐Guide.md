@@ -44,10 +44,13 @@ Healthcare providers who use the system to manage their appointment schedules. T
 <img width="341" alt="Screenshot 2024-05-20 at 12 33 52 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/74b53499-79a0-4c00-ac8f-3a50855985ca">
 
 
-### How to Login
+### How to Login?
 1. make sure you have an account 
 <img width="341" alt="Screenshot 2024-05-20 at 12 31 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/64078814-162c-4b85-a603-5889afbac694">
 
+2.Enter your Email and Password
+
+3.Press on Login
 
 
 
