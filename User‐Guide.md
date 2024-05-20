@@ -45,14 +45,17 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 ## How to Login?
 1. make sure you have an account 
-<img width="341" alt="Screenshot 2024-05-20 at 12 31 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/64078814-162c-4b85-a603-5889afbac694">
+
 
 2. Select Patient
 
 3. Login page will appear, enter your email and password
+<img width="341" alt="Screenshot 2024-05-20 at 12 31 43 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/d121b287-4dd3-4d28-85cb-33b477a03d1b">
 
-3.Press on Login
 
+4.Press on Login
+
+<img width="207" alt="Screenshot 2024-05-20 at 11 21 17 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/ca339188-b9a3-42a2-ba58-12f6ad2a6ef0">
 
 
 <img width="341" alt="Screenshot 2024-05-20 at 12 33 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/117ff8b7-d4a2-4d3c-a8ba-0e52f812eccd">
@@ -80,23 +83,44 @@ or you can press see all to see all doctors.
 4. Click on the chosen doctor
 
 5. View his experience and his rating 
+<img width="341" alt="Screenshot 2024-05-20 at 12 34 11 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/eaed9eb4-350b-4816-82fa-84b6a672bc39">
+
 
 6. Press on book an appointment
+<img width="207" alt="Screenshot 2024-05-20 at 10 52 19 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/50d5f395-b4cf-4b81-9945-264d4f26a487">
+
 
 7.  Select a date that suits you.
+<img width="341" alt="Screenshot 2024-05-20 at 12 35 03 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/1c6c3230-e4bc-47d2-83a7-38c596fd70ee">
+<img width="341" alt="Screenshot 2024-05-20 at 12 35 16 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/ffdb3b88-72e1-48a1-8a08-8008e941426a">
+<img width="341" alt="Screenshot 2024-05-20 at 12 35 09 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/4141ec00-40db-4cda-ae24-609424e4459a">
+
+
 # Features and Functionality for Doctors
+<img width="341" alt="Screenshot 2024-05-20 at 12 31 08 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/90186bfe-c306-470b-97f8-d66fe20e4130">
 
 ###  How to Sign Up:
 
 1. Click on Sign Up button
+<img width="213" alt="Screenshot 2024-05-20 at 12 05 33 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/92e6dd54-3b89-465c-907a-5ebc976f0572">
+
 
 2. Enter your full Information  
 
-3. Press Next
+<img width="291" alt="Screenshot 2024-05-01 at 11 24 30 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/72f19564-5153-40bf-b553-255844e84f2e">
 
-4. Enter your Professional Information  
+3. Press Next
+<img width="207" alt="Screenshot 2024-05-20 at 11 30 35 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/654282cd-46cc-48fc-8070-3f3e1dc80d80">
+
+
+
+4. Enter your Professional Information 
+<img width="332" alt="Screenshot 2024-05-20 at 4 51 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/1e0bda6a-fe33-4b94-9b5f-01969eed53e7">
+ 
 
 5. press Sign Up
+<img width="207" alt="Screenshot 2024-05-20 at 11 33 37 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e4c795e8-8399-4a2e-b764-dd1290fcf9e2">
+
  
 
 ## How to login?
@@ -133,28 +157,23 @@ or you can press see all to see all doctors.
 
 
 
-<img width="341" alt="Screenshot 2024-05-20 at 12 34 11 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/eaed9eb4-350b-4816-82fa-84b6a672bc39">
 
 
 
 
 
-<img width="341" alt="Screenshot 2024-05-20 at 12 35 03 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/1c6c3230-e4bc-47d2-83a7-38c596fd70ee">
 
 
-<img width="341" alt="Screenshot 2024-05-20 at 12 35 03 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/1f669ca9-6fc6-412a-b15a-01909df463c9">
-
-<img width="341" alt="Screenshot 2024-05-20 at 12 35 09 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/4141ec00-40db-4cda-ae24-609424e4459a">
-
-<img width="341" alt="Screenshot 2024-05-20 at 12 35 16 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/ffdb3b88-72e1-48a1-8a08-8008e941426a">
-<img width="341" alt="Screenshot 2024-05-20 at 12 31 08 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/90186bfe-c306-470b-97f8-d66fe20e4130">
-<img width="341" alt="Screenshot 2024-05-20 at 12 31 43 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e28402d5-65e3-43b6-bcd4-cdff808e0440">
 
 
-<img width="291" alt="Screenshot 2024-05-01 at 11 24 30 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/72f19564-5153-40bf-b553-255844e84f2e">
-<img width="341" alt="Screenshot 2024-05-20 at 12 35 34 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/46aa6023-0393-422e-8cd1-8a773292fcbf">
 
-<img width="332" alt="Screenshot 2024-05-20 at 4 51 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/1e0bda6a-fe33-4b94-9b5f-01969eed53e7">
+
+
+
+
+
+
+
 <img width="341" alt="Screenshot 2024-05-20 at 12 35 43 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/fd6e8b86-699d-4bc5-aeed-210f675718c5">
 <img width="341" alt="Screenshot 2024-05-20 at 12 35 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/67edec3f-7b4c-43db-b377-a40cb36c9a0a">
 
