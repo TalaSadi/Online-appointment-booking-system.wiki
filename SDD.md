@@ -28,8 +28,9 @@ In the sequence diagram for the "Reserve Appointment" use case, the patient begi
 
 ##  performance
 * To enhance performance, we'll implement dynamic load balancing to evenly distribute traffic across multiple servers, ensuring efficient resource usage and preventing bottlenecks. This approach adjusts in real-time to varying traffic loads, optimizing server efficiency and responsiveness for consistent high performance, especially during peak usage.
- # Data Design
-  * ERD
+# Data Design
+## Physical ERD
+In the ERD (Entity-Relationship Diagram) representing an Appointment Booking System, the **User** entity includes attributes such as userId, name, and email. **Patient** and **Doctor** entities are distinct entities, with **Patient** focusing on viewing and reserving appointments, and **Doctor** managing appointments through the **Calendar** entity. The **Appointments** entity handles details of individual appointments, while the **Calendar** entity tracks a doctor's schedule, linking back to **Doctor** and **Appointments**.
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/ERD.png)
 #  User Interface Design
   * Wireframes
