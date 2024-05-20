@@ -18,8 +18,8 @@ Healthcare providers who use the system to manage their appointment schedules. T
 <img width="531" alt="Screenshot 2024-05-20 at 12 22 07 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/85b0bc91-4670-4caf-9a32-0d113b729d57">
 
 
-# Features and Functionality
-## Patients
+# Features and Functionality for patients
+
 ###  How to Sign Up:
 1. Click on Sign Up button
 <img width="213" alt="Screenshot 2024-05-20 at 12 05 33 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/37fbf6f4-d6e8-4d08-a2b0-7aa94f73408b">
@@ -79,14 +79,36 @@ or you can press see all to see all doctors.
 5. Press on book an appointment
 
 6.  Select a date that suits you.
-##  How to sign up?
+# Features and Functionality for Doctors
+###  How to Sign Up:
+1. Click on Sign Up button
 
+2. Enter your full Information  
+
+3. Press Next
+
+4. Enter your Professional Information  
+
+5. press Sign Up
+ 
 
 ## How to login?
+1. make sure you have an account 
 
+2.Enter your Email and Password
+
+3.Press on Login
 
 ##  How to cancel appointment?
+1. make sure you have an account 
 
+2. Login
+
+3. Press on upcoming appointments
+
+4. Press cancel on the chosen appointment
+
+5. Verification message will appear, press yes
 
 ## How to view past/upcoming appointments?
 
