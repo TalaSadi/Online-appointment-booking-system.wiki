@@ -33,7 +33,7 @@ Spare (cold spare). Cold sparing refers to a configuration in which redundant sp
 
  # Data Design
   * ERD
-
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/ERD.png)
 #  User Interface Design
   * Wireframes
 <img width="448" alt="Screenshot 2024-05-18 at 10 19 01 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/c2fd1c5b-8eee-4343-9ced-1eaf048e72d5">
