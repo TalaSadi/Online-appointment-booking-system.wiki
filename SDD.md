@@ -16,7 +16,7 @@ The scope of an online appointment booking system includes streamlining the sche
   * Component Diagram
 
     **Layered Architecture that achieves Availability and Performance**
-![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-16%20at%204.12.36%20PM.jpeg)
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-20%20at%206.44.16%20PM.jpeg)
 
   * Class Diagram
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/class.png)
