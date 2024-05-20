@@ -57,17 +57,24 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 ###  How to choose a doctor?
-1.if you know the doctor name go to search bar and search for him 
-or you can press see all to see all doctors
+1.Login
+2.if you know your doctor's name go to the search bar and search for him 
+or you can press see all to see all doctors.
+
 
 <img width="341" alt="Screenshot 2024-05-20 at 12 34 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/76a21a02-c3a0-4b9e-a30e-337ae363a116">
 
-### How to view available doctors?
-
 ### How to reserve appointment?
+1. Login
+2. if you know your doctor's name go to the search bar and search for him 
+or you can press see all to see all doctors.
+3. Click on the chosen doctor
 
+4. View his experience and his rating 
 
-## Doctor
+5. Press on book an appointment
+
+6- Select a date that suits you.
 ### How to sign up?
 
 
