@@ -6,23 +6,19 @@ The purpose of an online appointment booking system is to facilitate the easy an
 The scope of an online appointment booking system includes streamlining the scheduling process for Doctors  and patients , reducing administrative workload, minimizing no-shows with automated reminders, offering 24/7 accessibility for bookings, and integrating with various calendar and management tools to enhance overall efficiency and customer satisfaction.
 
 
-
-
-
-
-
-
-# System Architecture
+# Overview
   * Component Diagram
 
-    **Layered Architecture that achieves Availability and Performance**
-![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-20%20at%206.44.16%20PM.jpeg)
+       **Layered Architecture that achieves Availability and Performance**
+         ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-20%20at%206.44.16%20PM.jpeg)
 
-  * Class Diagram
-![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/class.png)
-  * Sequence Diagram:
+  * Components
+       **Class Diagram
+          ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/class.png)
 
-![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq2.PNG)
+  * Interaction
+       **Sequence Diagram
+         ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq2.PNG)
 
 
 # Design Patterns and principles
