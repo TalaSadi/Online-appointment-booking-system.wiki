@@ -37,66 +37,42 @@ The Online Appointment Booking System is a mobile application designed to stream
 | ID               | 01        |
 | Name | Sign Up |
 | Brief Description| Doctors creates a new account |
-| Primary Actor    | Patient     |
+| Primary Actor    | Doctor     |
 | Secondary Actor  | N/A         |
 | Precondition     | N/A         |
-| Main Flow        | 1. Patient accesses the Sign Up page<br>2. Patient enters personal information and selects a username and password<br>3. System verifies the information and creates the new account |
-| Postcondition    | Patient has a new account and can log in to the Appointments Booking System |
-| Alternative Flow | 1. Patient enters invalid information and receives an error message<br>2. Patient decides not to complete the sign up process |
+| Main Flow        | 1. Doctor accesses the Sign Up page<br>2. Doctor enters their personal information and selects a username and password<br>3. System verifies the information and creates the new account |
+| Postcondition    | Doctor has a new account and can log in to the Appointments Booking System |
+| Alternative Flow | 1. Doctor enters invalid information and receives an error message<br>2. Doctor decides not to complete the sign up process |
 
 | | Description |
 |------------------|-------------|
 | ID               | 02        |
 | Name | Login  |
-| Brief Description| Patient accesses their account |
-| Primary Actor    | Patient     |
+| Brief Description| Doctor accesses their account |
+| Primary Actor    | Doctor     |
 | Secondary Actor  | N/A         |
-| Precondition     | Patient has a valid account |
-| Main Flow        | 1. Patient accesses the Log In page<br>2. Patient enters their username and password<br>3. System verifies the information and grants access to the account |
-| Postcondition    | Patient is logged in and can use the Appointments Booking System |
-| Alternative Flow | 1. Patient enters invalid information and receives an error message<br>2. Patient decides not to complete the log in process |
+| Precondition     | Doctor has a valid account |
+| Main Flow        | 1. Doctor accesses the Log In page<br>2. Doctor enters their username and password<br>3. System verifies the information and grants access to the account |
+| Postcondition    | Doctor has logged in and can use the Appointments Booking System |
+| Alternative Flow | 1. Doctor enters invalid information and receives an error message<br>2. Doctor decides not to complete the log in process |
 
-| | Description |
-|------------------|-------------|
-| ID               | 03       |
-| Name | Choose Doctor   |
-| Brief Description| Patient selects a doctor for an appointment |
-| Primary Actor    | Patient     |
-| Secondary Actor  | N/A         |
-| Precondition     | Patient is logged in to the Appointments Booking System |
-| Main Flow        | 1. Patient accesses the list of available doctors<br>2. Patient selects a doctor and views their available appointments |
-| Postcondition    | Patient has selected a doctor and can reserve an appointment |
-| Alternative Flow | 1. Patient decides not to select a doctor |
 
 |  | Description |
 |------------------|-------------|
-| ID               | 04        |
-| Name | View Appointment  |
-| Brief Description| Patient views the details of a specific appointment |
-| Primary Actor    | Patient     |
+| ID               | 03        |
+| Name | View Appointments  |
+| Brief Description| Doctor views the details of a an appointment |
+| Primary Actor    | Doctor     |
 | Secondary Actor  | N/A         |
-| Precondition     | Patient is logged in to the Appointments Booking System and has at least one appointment |
-| Main Flow        | 1. Patient accesses the list of their appointments<br>2. Patient selects a specific appointment and views its details |
-| Postcondition    | Patient has viewed the details of the selected appointment |
-| Alternative Flow | 1. Patient decides not to view the appointment details |
-
-| | Description |
-|------------------|-------------|
-| ID               | 05       |
-| Name | Reserve Appointment  |
-| Brief Description| Patient reserves a specific appointment time with a doctor |
-| Primary Actor    | Patient     |
-| Secondary Actor  | Doctor        |
-| Precondition     | Patient has logged in to the Appointments Booking System and has selected a doctor |
-| Main Flow        | 1. Patient views the available appointments for the selected doctor<br>2. Patient selects a specific appointment time and reserves it |
-| Postcondition    | Patient has reserved the selected appointment time and it is visible in their calendar |
-| Alternative Flow | 1. Patient decides not to reserve the appointment time |
-
+| Precondition     | Doctor has logged into the Appointments Booking System  |
+| Main Flow        | 1. Doctor accesses the list of their past/upcoming appointments<br>2. Doctor selects a specific appointment and views its details |
+| Postcondition    | Doctor views the details of the selected appointment |
+| Alternative Flow | 1. Doctor decides not to view the appointment details |
 
 
 | | Description |
 |------------------|-------------|
-| ID               | 06       |
+| ID               | 04      |
 | Name |  Cancel Appointment   |
 | Brief Description|  Doctor cancels a reserved appointment |
 | Primary Actor    | Doctor     |
@@ -106,7 +82,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Postcondition    | Appointment is removed from the patient's calendar and is available for other patients to reserve |
 | Alternative Flow | 1. Doctor decides not to cancel the appointment |
 
-## Patient's Specification
+###  Patient's Specification
 
 |  | Description |
 |------------------|-------------|
