@@ -36,13 +36,12 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 5. press Sign Up
-<img width="341" alt="Screenshot 2024-05-20 at 12 33 45 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/2f0c73e4-ea86-4f5a-bd11-0ec8a7409753">
+<img width="207" alt="Screenshot 2024-05-20 at 10 48 23 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5132d253-22a0-412b-b90b-b7fd6a23708d">
 
 
 6.Press on Go to home page
 
-<img width="341" alt="Screenshot 2024-05-20 at 12 33 52 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/74b53499-79a0-4c00-ac8f-3a50855985ca">
-
+<img width="207" alt="Screenshot 2024-05-20 at 10 51 04 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/f2424bd5-4de1-49cb-9503-dbe177636219">
 
 ### How to Login?
 1. make sure you have an account 
@@ -58,10 +57,8 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 ###  How to choose a doctor?
-1.Login
-2.if you know your doctor's name go to the search bar and search for him 
-or you can press see all to see all doctors.
-
+1.if you know the doctor name go to search bar and search for him 
+or you can press see all to see all doctors
 
 <img width="341" alt="Screenshot 2024-05-20 at 12 34 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/76a21a02-c3a0-4b9e-a30e-337ae363a116">
 
