@@ -230,6 +230,7 @@ Answer: Use the search function on the booking page to find a specific doctor by
 **Prepare for Your Appointment:** Before your appointment, prepare any necessary documents, such as medical records or insurance information. Make a list of questions or concerns to discuss with your doctor to make the most of your visit.
 
 **keep your notifications on; you will receive alerts if the doctor cancels your appointments.
+
 # User Permissions and Security
 ### 1.Patients: 
 
