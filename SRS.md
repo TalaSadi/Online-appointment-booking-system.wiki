@@ -195,20 +195,20 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 # Quality Attributes:
 ## Availability
-### Uptime
+### 1. Uptime
 ####  1. The system should achieve an uptime of 99.9% over any given month, excluding scheduled maintenance periods.
 
-###  Scheduled Maintenance
+###  2. Scheduled Maintenance
 #### 1. Scheduled maintenance windows should be predefined and communicated to users at least 48 hours in advance.
 #### 2. Scheduled maintenance should not exceed 4 hours per month.
 #### 3. Maintenance should be scheduled during off-peak hours to minimize user impact.
 
 ## Performance
-###  Response Time
+###  1. Response Time
 #### 1. The system should respond to user actions (e.g., login, appointment booking) within 2 seconds.
 #### 2. Page load times for all major pages should be under 3 seconds under normal load conditions.
 
-###  Throughput
+###  2. Throughput
 #### 1. The system should be able to handle 1000 concurrent users without performance degradation.
 #### 2. The system should support a minimum of 500 appointment bookings per minute.
 
