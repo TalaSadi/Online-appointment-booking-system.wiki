@@ -123,13 +123,13 @@ The Online Appointment Booking System is a mobile application designed to stream
 |  | Description |
 |------------------|-------------|
 | ID               | 04        |
-| Name | View Available Appointment  |
+| Name | View Available Appointments  |
 | Brief Description| Patient views the details of a specific appointment |
 | Primary Actor    | Patient     |
 | Secondary Actor  | N/A         |
 | Precondition     | Patient is logged in to the Appointments Booking System and has at least one appointment |
 | Main Flow        | 1. Patient accesses the list of their appointments<br>2. Patient selects a specific appointment and views its details |
-| Postcondition    | Patient has viewed the details of the selected appointment |
+| Postcondition    | Patient views the details of the selected appointment |
 | Alternative Flow | 1. Patient decides not to view the appointment details |
 
 | | Description |
