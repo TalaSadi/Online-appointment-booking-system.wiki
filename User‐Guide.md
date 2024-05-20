@@ -220,7 +220,7 @@ or you can press see all to see all doctors.
 3.confirm your booking. 
 4.You will receive a confirmation notification
 
- **3. How do I find a specific doctor?
+**3. How do I find a specific doctor?
 Answer: Use the search function on the booking page to find a specific doctor by entering their name, specialty, or location. You can also browse through a list of doctors and filter by specialty or availability.
 
 # Tips and Best Practices
