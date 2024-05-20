@@ -100,6 +100,7 @@ or you can press see all to see all doctors.
  
 
 ## How to login?
+
 1. Select Patient 
 
 2. make sure you have an account 
@@ -109,11 +110,13 @@ or you can press see all to see all doctors.
 4.Press on Login
 
 ## How to view past/upcoming appointments?
-1. make sure you have an account 
+1. Select Patient
 
-2. Login
+2. make sure you have an account 
 
-3. Press on upcoming appointments
+3. Login
+
+4. Press on upcoming appointments
 
 ##  How to cancel appointment?
 1. make sure you have an account 
