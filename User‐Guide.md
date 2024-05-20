@@ -47,7 +47,9 @@ Healthcare providers who use the system to manage their appointment schedules. T
 1. make sure you have an account 
 <img width="341" alt="Screenshot 2024-05-20 at 12 31 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/64078814-162c-4b85-a603-5889afbac694">
 
-2.Enter your Email and Password
+2. Select Patient
+
+3. Login page will appear, enter your email and password
 
 3.Press on Login
 
@@ -57,30 +59,35 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 ##  How to choose a doctor?
-1.Login
+1. Select Patient
+2. Login
 
-2.if you know your doctor's name go to the search bar and search for him 
+3. if you know your doctor's name go to the search bar and search for him 
 or you can press see all to see all doctors.
 
 
 <img width="341" alt="Screenshot 2024-05-20 at 12 34 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/76a21a02-c3a0-4b9e-a30e-337ae363a116">
 
 ## How to reserve appointment?
-1. Login
+1. Select Patient
 
-2. If you know your doctor's name go to the search bar and search for him 
+2. Login
+
+3. If you know your doctor's name go to the search bar and search for him 
 
 or you can press see all to see all doctors.
 
-3. Click on the chosen doctor
+4. Click on the chosen doctor
 
-4. View his experience and his rating 
+5. View his experience and his rating 
 
-5. Press on book an appointment
+6. Press on book an appointment
 
-6.  Select a date that suits you.
+7.  Select a date that suits you.
 # Features and Functionality for Doctors
+
 ###  How to Sign Up:
+
 1. Click on Sign Up button
 
 2. Enter your full Information  
@@ -93,11 +100,13 @@ or you can press see all to see all doctors.
  
 
 ## How to login?
-1. make sure you have an account 
+1. Select Patient 
 
-2.Enter your Email and Password
+2. make sure you have an account 
 
-3.Press on Login
+3.Enter your Email and Password
+
+4.Press on Login
 
 ## How to view past/upcoming appointments?
 1. make sure you have an account 
