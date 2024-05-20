@@ -145,6 +145,9 @@ or you can press see all to see all doctors.
 3. Login
 
 4. Press on upcoming appointments
+<img width="341" alt="Screenshot 2024-05-20 at 12 36 35 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5748a6be-61e1-4fb6-a417-3c07b854f4b5">
+<img width="341" alt="Screenshot 2024-05-20 at 12 36 30 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5f9c2a03-f17b-48bd-acae-fcb0718362cc">
+
 
 ##  How to cancel appointment?
 1. Select Doctor
@@ -156,6 +159,7 @@ or you can press see all to see all doctors.
 4. Press on upcoming appointments
 
 5. Press cancel on the chosen appointment
+<img width="341" alt="Screenshot 2024-05-20 at 12 37 03 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5cff6a17-ed94-4561-aebb-830d6e05d6fa">
 
 6. Verification message will appear, press yes
 
@@ -182,9 +186,8 @@ or you can press see all to see all doctors.
 
 
 
-<img width="341" alt="Screenshot 2024-05-20 at 12 36 30 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5f9c2a03-f17b-48bd-acae-fcb0718362cc">
-<img width="341" alt="Screenshot 2024-05-20 at 12 36 35 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5748a6be-61e1-4fb6-a417-3c07b854f4b5">
-<img width="341" alt="Screenshot 2024-05-20 at 12 37 03 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5cff6a17-ed94-4561-aebb-830d6e05d6fa">
+
+
 
 
 <img width="332" alt="Screenshot 2024-05-20 at 8 50 10 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/4a3ec8dd-b988-4aba-9f42-f0e928c78cad">
