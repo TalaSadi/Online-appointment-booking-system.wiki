@@ -153,39 +153,35 @@ The Online Appointment Booking System is a mobile application designed to stream
 #### 1.1.2 Users should be able to enter their password.
 #### 1.1.3 Users should be able to confirm their password.
 #### 1.1.4 Users should be able to submit the sign-up form.
-#### 1.1.5 Users should receive a confirmation email upon successful registration.
+
 
 ### 1.2 Log In
 #### 1.2.1 Users should be able to enter their email address.
 #### 1.2.2 Users should be able to enter their password.
 #### 1.2.3 Users should be able to submit the login form.
-#### 1.2.4 Users should be authenticated and redirected to their dashboard upon successful login.
 
-## 2. Doctor Selection
+
+## 2. Doctor Selection (Patient Side)
 ### 2.1 Choose Doctor
-#### 2.1.1 Users should be able to view a list of available doctors.
-#### 2.1.2 Users should be able to filter doctors by specialty.
-#### 2.1.3 Users should be able to select a doctor for booking an appointment.
+#### 2.1.1 Patient should be able to view a list of available doctors.
+#### 2.1.2 Patient should be able to select a doctor for reserving an appointment.
 
-## 3. Appointment Management
+## 3. Appointment Management (Patient Side)
 ### 3.1 View Available Appointments
-#### 3.1.1 Users should be able to view available appointment slots for a selected doctor.
-#### 3.1.2 Users should be able to filter available slots by date and time.
+#### 3.1.1 Patient should be able to view available appointment slots for a selected doctor.
 
-### 3.2 Reserve Appointment
-#### 3.2.1 Users should be able to select an available appointment slot.
-#### 3.2.2 Users should be able to confirm the reservation of the selected slot.
-#### 3.2.3 Users should receive a confirmation email upon successful reservation.
+### 3.2 Reserve Appointment (Patient Side)
+#### 3.2.1 Patient should be able to select an available appointment slot.
+#### 3.2.2 Patient should be able to confirm the reservation of the selected slot.
 
-## 3.3 Cancel Appointment
-#### 3.3.1 Users should be able to view their reserved appointments.
-#### 3.3.2 Users should be able to select an appointment to cancel.
-#### 3.3.3 Users should be able to confirm the cancellation of the selected appointment.
-#### 3.3.4 Users should receive a cancellation confirmation email.
+## 3.3 Cancel Appointment (Doctor Side)
+#### 3.3.1 Doctors should be able to view their appointments.
+#### 3.3.2 Doctors should be able to select an appointment to cancel.
+#### 3.3.3 Doctors should be able to confirm the cancellation of the selected appointment.
 
-### 3.4 View Appointments
-#### 3.4.1 Users should be able to view a list of their past and upcoming appointments.
-#### 3.4.2 Users should be able to filter appointments by date and status (upcoming, past, cancelled).
+### 3.4 View Appointments (Doctor Side)
+#### 3.4.1 Doctors should be able to view a list of their past and upcoming appointments.
+#### 3.4.2 Doctors should be able to filter appointments by date and status (upcoming, past).
 
 ## 4. Calendar Management (Doctor Side)
 ### 4.1 Create Calendar
