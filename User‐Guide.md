@@ -66,15 +66,17 @@ or you can press see all to see all doctors.
 
 ### How to reserve appointment?
 1. Login
-2. if you know your doctor's name go to the search bar and search for him 
+
+2. If you know your doctor's name go to the search bar and search for him 
 or you can press see all to see all doctors.
+
 3. Click on the chosen doctor
 
 4. View his experience and his rating 
 
 5. Press on book an appointment
 
-6- Select a date that suits you.
+6.  Select a date that suits you.
 ### How to sign up?
 
 
