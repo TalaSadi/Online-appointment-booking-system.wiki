@@ -43,7 +43,7 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 <img width="207" alt="Screenshot 2024-05-20 at 10 51 04 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/f2424bd5-4de1-49cb-9503-dbe177636219">
 
-### How to Login?
+## How to Login?
 1. make sure you have an account 
 <img width="341" alt="Screenshot 2024-05-20 at 12 31 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/64078814-162c-4b85-a603-5889afbac694">
 
@@ -56,18 +56,20 @@ Healthcare providers who use the system to manage their appointment schedules. T
 <img width="341" alt="Screenshot 2024-05-20 at 12 33 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/117ff8b7-d4a2-4d3c-a8ba-0e52f812eccd">
 
 
-###  How to choose a doctor?
+##  How to choose a doctor?
 1.Login
+
 2.if you know your doctor's name go to the search bar and search for him 
 or you can press see all to see all doctors.
 
 
 <img width="341" alt="Screenshot 2024-05-20 at 12 34 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/76a21a02-c3a0-4b9e-a30e-337ae363a116">
 
-### How to reserve appointment?
+## How to reserve appointment?
 1. Login
 
 2. If you know your doctor's name go to the search bar and search for him 
+
 or you can press see all to see all doctors.
 
 3. Click on the chosen doctor
@@ -77,16 +79,16 @@ or you can press see all to see all doctors.
 5. Press on book an appointment
 
 6.  Select a date that suits you.
-### How to sign up?
+##  How to sign up?
 
 
-### How to login?
+## How to login?
 
 
-### How to cancel appointment?
+##  How to cancel appointment?
 
 
-### How to view past/upcoming appointments?
+## How to view past/upcoming appointments?
 
 
 
