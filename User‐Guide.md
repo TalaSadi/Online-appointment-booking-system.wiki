@@ -120,6 +120,7 @@ or you can press see all to see all doctors.
 
 5. press Sign Up
 <img width="207" alt="Screenshot 2024-05-20 at 11 33 37 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e4c795e8-8399-4a2e-b764-dd1290fcf9e2">
+<img width="341" alt="Screenshot 2024-05-20 at 12 35 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/67edec3f-7b4c-43db-b377-a40cb36c9a0a">
 
  
 
@@ -130,8 +131,11 @@ or you can press see all to see all doctors.
 2. make sure you have an account 
 
 3.Enter your Email and Password
+<img width="341" alt="Screenshot 2024-05-20 at 12 31 43 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/8c3cbc0d-ef3f-46a8-9482-0587cdc53bc2">
+
 
 4.Press on Login
+<img width="207" alt="Screenshot 2024-05-20 at 11 21 17 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/d627d8b0-80a6-429c-afb2-020345d96274">
 
 ## How to view past/upcoming appointments?
 1. Select Doctor
@@ -174,8 +178,8 @@ or you can press see all to see all doctors.
 
 
 
-<img width="341" alt="Screenshot 2024-05-20 at 12 35 43 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/fd6e8b86-699d-4bc5-aeed-210f675718c5">
-<img width="341" alt="Screenshot 2024-05-20 at 12 35 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/67edec3f-7b4c-43db-b377-a40cb36c9a0a">
+
+
 
 
 <img width="341" alt="Screenshot 2024-05-20 at 12 36 30 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5f9c2a03-f17b-48bd-acae-fcb0718362cc">
