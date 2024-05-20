@@ -215,10 +215,10 @@ The Online Appointment Booking System is a mobile application designed to stream
 
 # System Constrains:
 ## ISO 22301:
-### provides requirements for establishing, implementing, maintaining, and continually improving a business continuity management system (BCMS). Availability of critical processes and resources is a fundamental aspect of business continuity planning, and ISO 22301 addresses this within the broader context of organizational resilience.
+#### provides requirements for establishing, implementing, maintaining, and continually improving a business continuity management system (BCMS). Availability of critical processes and resources is a fundamental aspect of business continuity planning, and ISO 22301 addresses this within the broader context of organizational resilience.
 
 ## ISO/IEC 20000:
-### Information technology - Service management: This standard specifies requirements for an organization to establish, implement, maintain, and continually improve an IT service management system. Availability management is one of the key processes defined within this standard, focusing on ensuring that IT services are available when needed to meet business requirements.
+#### Information technology - Service management: This standard specifies requirements for an organization to establish, implement, maintain, and continually improve an IT service management system. Availability management is one of the key processes defined within this standard, focusing on ensuring that IT services are available when needed to meet business requirements.
 
 
 
