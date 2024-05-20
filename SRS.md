@@ -174,7 +174,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 #### 3.2.1 Patient should be able to select an available appointment slot.
 #### 3.2.2 Patient should be able to confirm the reservation of the selected slot.
 
-## 3.3 Cancel Appointment (Doctor Side)
+###  3.3 Cancel Appointment (Doctor Side)
 #### 3.3.1 Doctors should be able to view their appointments.
 #### 3.3.2 Doctors should be able to select an appointment to cancel.
 #### 3.3.3 Doctors should be able to confirm the cancellation of the selected appointment.
