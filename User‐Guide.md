@@ -45,7 +45,7 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 ## How to Login
-1. make sure you have an account (if you don’t please check link)
+1. make sure you have an account 
 <img width="341" alt="Screenshot 2024-05-20 at 12 31 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/64078814-162c-4b85-a603-5889afbac694">
 
 
