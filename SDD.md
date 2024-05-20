@@ -21,11 +21,13 @@ In the sequence diagram for the "Reserve Appointment" use case, the patient begi
 
 
 # Design Patterns and principles
-To achieve availability, we'll implement a **redundant spare** pattern to ensure that if one component fails, an immediate backup is available, minimizing downtime and ensuring continuity of operations. We'll utilize a cold spare for our system due to its lower cost.
+## Availability
+* To achieve availability, we'll implement a redundant spare pattern to ensure that if one component fails, an immediate backup is available, minimizing downtime and ensuring continuity of operations. We'll utilize a cold spare for our system due to its lower cost.
 
-Spare (cold spare). Cold sparing refers to a configuration in which redundant spares remain out of service until a failover occurs, at which point a power-on-reset procedure is initiated on the redundant spare prior to its being placed in service.
+* Cold spare pattern will be used, cold sparing refers to a configuration in which redundant spares remain out of service until a failover occurs, at which point a power-on-reset procedure is initiated on the redundant spare prior to its being placed in service.
 
-
+# performance
+* To enhance performance, we'll implement dynamic load balancing to evenly distribute traffic across multiple servers, ensuring efficient resource usage and preventing bottlenecks. This approach adjusts in real-time to varying traffic loads, optimizing server efficiency and responsiveness for consistent high performance, especially during peak usage.
  # Data Design
   * ERD
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/ERD.png)
