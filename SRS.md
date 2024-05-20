@@ -86,7 +86,7 @@ The Online Appointment Booking System is a mobile application designed to stream
 | Brief Description| Patient reserves a specific appointment time with a doctor |
 | Primary Actor    | Patient     |
 | Secondary Actor  | Doctor        |
-| Precondition     | Patient is logged in to the Appointments Booking System and has selected a doctor |
+| Precondition     | Patient has logged in to the Appointments Booking System and has selected a doctor |
 | Main Flow        | 1. Patient views the available appointments for the selected doctor<br>2. Patient selects a specific appointment time and reserves it |
 | Postcondition    | Patient has reserved the selected appointment time and it is visible in their calendar |
 | Alternative Flow | 1. Patient decides not to reserve the appointment time |
