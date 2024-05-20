@@ -11,8 +11,7 @@ Individuals who need to book appointments with healthcare providers. The guide w
 Healthcare providers who use the system to manage their appointment schedules. The guide will assist them in setting up their availability, handling appointments, and utilizing any additional tools provided by the system.
 
 # User Interface Overview
-
-# Features and Functionality
+<img width="382" alt="Screenshot 2024-05-19 at 5 38 46 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/09625f48-03d9-48e7-9ca3-75b9015172f8"><img width="399" alt="Screenshot 2024-05-19 at 6 52 50 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/c171c68f-2dc1-490f-aeef-c02216780a66"><img width="489" alt="Screenshot 2024-05-19 at 7 09 30 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/924bec65-e8ef-4dc6-9dbd-a340fec416f0">img width="382" alt="Screenshot 2024-05-19 at 5 38 46 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/759f186b-0e9e-435d-99f4-3bc3d1f79351"><img width="531" alt="Screenshot 2024-05-20 at 12 22 07 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/85b0bc91-4670-4caf-9a32-0d113b729d57"># Features and Functionality
 ## How to Sign Up:
 1. Click on Sign Up button
 <img width="213" alt="Screenshot 2024-05-20 at 12 05 33 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/37fbf6f4-d6e8-4d08-a2b0-7aa94f73408b">
