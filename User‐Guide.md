@@ -19,7 +19,8 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 
 # Features and Functionality
-## How to Sign Up:
+## Patients
+###  How to Sign Up:
 1. Click on Sign Up button
 <img width="213" alt="Screenshot 2024-05-20 at 12 05 33 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/37fbf6f4-d6e8-4d08-a2b0-7aa94f73408b">
 
@@ -44,7 +45,7 @@ Healthcare providers who use the system to manage their appointment schedules. T
 <img width="341" alt="Screenshot 2024-05-20 at 12 33 52 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/74b53499-79a0-4c00-ac8f-3a50855985ca">
 
 
-## How to Login
+### How to Login
 1. make sure you have an account 
 <img width="341" alt="Screenshot 2024-05-20 at 12 31 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/64078814-162c-4b85-a603-5889afbac694">
 
@@ -54,13 +55,30 @@ Healthcare providers who use the system to manage their appointment schedules. T
 <img width="341" alt="Screenshot 2024-05-20 at 12 33 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/117ff8b7-d4a2-4d3c-a8ba-0e52f812eccd">
 
 
-## How to choose a doctor?
-1.if you now the doctor name go to search bar and search for him 
-or you can press see all to see all tope doctors
+###  How to choose a doctor?
+1.if you know the doctor name go to search bar and search for him 
+or you can press see all to see all doctors
 
 <img width="341" alt="Screenshot 2024-05-20 at 12 34 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/76a21a02-c3a0-4b9e-a30e-337ae363a116">
 
-## How to view available doctors?
+### How to view available doctors?
+
+### How to reserve appointment?
+
+
+## Doctor
+### How to sign up?
+
+
+### How to login?
+
+
+### How to cancel appointment?
+
+
+### How to view past/upcoming appointments?
+
+
 
 <img width="341" alt="Screenshot 2024-05-20 at 12 34 11 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/eaed9eb4-350b-4816-82fa-84b6a672bc39">
 
