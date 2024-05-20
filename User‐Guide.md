@@ -121,7 +121,7 @@ or you can press see all to see all doctors.
 
 5. press Sign Up
 <img width="207" alt="Screenshot 2024-05-20 at 11 33 37 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e4c795e8-8399-4a2e-b764-dd1290fcf9e2">
-<img width="341" alt="Screenshot 2024-05-20 at 12 35 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/67edec3f-7b4c-43db-b377-a40cb36c9a0a">
+
 
  
 
