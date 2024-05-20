@@ -89,4 +89,4 @@ Calendrer API:
 
 The Google Calendar API is a RESTful API that can be accessed through explicit HTTP calls or using the Google Client Libraries. The API exposes most of the features available in the Google Calendar Web interface.
 
-+link
+[Google Calendar API](https://developers.google.com/calendar/api/guides/overview)
