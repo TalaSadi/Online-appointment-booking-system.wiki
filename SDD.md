@@ -7,9 +7,9 @@ The scope of an online appointment booking system includes streamlining the sche
 
 
 # Overview
-  * Component Diagram
-       Layered Architecture that achieves Availability and Performance
-         ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-20%20at%206.44.16%20PM.jpeg)
+## Component Diagram
+#### For the Appointment Booking System, a layered architecture is implemented to ensure performance, security, and availability. The DNS layer directs user requests, while Load Balancers distribute traffic efficiently. The User Interface provides a responsive front-end, with Authentication securing user access. The Business Logic layer processes core functions, and Replicated Databases ensure high availability and data redundancy.
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-20%20at%206.44.16%20PM.jpeg)
 
 # Components
    ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/class.png)
