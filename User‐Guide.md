@@ -59,6 +59,14 @@ Healthcare providers who use the system to manage their appointment schedules. T
 
 <img width="332" alt="Screenshot 2024-05-20 at 4 51 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/1e0bda6a-fe33-4b94-9b5f-01969eed53e7">
 <img width="341" alt="Screenshot 2024-05-20 at 12 35 43 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/fd6e8b86-699d-4bc5-aeed-210f675718c5">
+<img width="341" alt="Screenshot 2024-05-20 at 12 35 47 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/67edec3f-7b4c-43db-b377-a40cb36c9a0a">
+
+
+<img width="341" alt="Screenshot 2024-05-20 at 12 36 30 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5f9c2a03-f17b-48bd-acae-fcb0718362cc">
+<img width="341" alt="Screenshot 2024-05-20 at 12 36 35 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5748a6be-61e1-4fb6-a417-3c07b854f4b5">
+<img width="341" alt="Screenshot 2024-05-20 at 12 37 03 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/5cff6a17-ed94-4561-aebb-830d6e05d6fa">
+
+
 
 
 
