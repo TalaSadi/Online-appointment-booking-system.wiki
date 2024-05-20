@@ -231,13 +231,11 @@ Answer: Use the search function on the booking page to find a specific doctor by
 
 **Prepare for Your Appointment:** Before your appointment, prepare any necessary documents, such as medical records or insurance information. Make a list of questions or concerns to discuss with your doctor to make the most of your visit.
 
-**Be Considerate with Cancellations:** If you need to cancel or reschedule an appointment, do so as early as possible. This allows other patients the opportunity to book that slot and helps maintain an efficient schedule for doctors.
+**keep your notifications on; you will receive alerts if the doctor cancels your appointments.
 # User Permissions and Security
 ### 1.Patients: 
 
 **Book Appointments:** Patients can search for doctors, view available time slots, and book, reschedule, or cancel appointments.
-
-**View Appointment History:** Patients can access their appointment history and any associated notes or summaries.
 
 **Receive Notifications:** Patients receive notifications about upcoming appointments, cancellations, and any relevant updates
 
@@ -245,7 +243,7 @@ Answer: Use the search function on the booking page to find a specific doctor by
 
 **View Patient Information:** Doctors can access patient profiles, appointment histories, and medical records relevant to their consultations.
 
-**Manage Appointments:** Doctors can view, confirm, reschedule, or cancel appointments. They can also send notifications to patients.
+**Manage Appointments:** Doctors can view, confirm or cancel appointments. They can also send notifications to patients.
 
 # Support and Contact Info
 Email Support:
