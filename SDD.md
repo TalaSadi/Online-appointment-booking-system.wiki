@@ -26,7 +26,7 @@ In the sequence diagram for the "Reserve Appointment" use case, the patient begi
 
 * Cold spare pattern will be used, cold sparing refers to a configuration in which redundant spares remain out of service until a failover occurs, at which point a power-on-reset procedure is initiated on the redundant spare prior to its being placed in service.
 
-# performance
+##  performance
 * To enhance performance, we'll implement dynamic load balancing to evenly distribute traffic across multiple servers, ensuring efficient resource usage and preventing bottlenecks. This approach adjusts in real-time to varying traffic loads, optimizing server efficiency and responsiveness for consistent high performance, especially during peak usage.
  # Data Design
   * ERD
