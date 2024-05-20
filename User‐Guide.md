@@ -58,7 +58,8 @@ Healthcare providers who use the system to manage their appointment schedules. T
 <img width="207" alt="Screenshot 2024-05-20 at 11 21 17 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/ca339188-b9a3-42a2-ba58-12f6ad2a6ef0">
 
 
-<img width="341" alt="Screenshot 2024-05-20 at 12 33 59 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/117ff8b7-d4a2-4d3c-a8ba-0e52f812eccd">
+<img width="207" alt="Screenshot 2024-05-20 at 11 42 42 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/f361e23b-b3df-4348-a2da-255bdb01beb6">
+
 
 
 ##  How to choose a doctor?
