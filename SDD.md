@@ -33,15 +33,15 @@ In the sequence diagram for the "Reserve Appointment" use case, the patient begi
 In the ERD (Entity-Relationship Diagram) representing an Appointment Booking System, the **User** entity includes attributes such as userId, name, and email. **Patient** and **Doctor** entities are distinct entities, with **Patient** focusing on viewing and reserving appointments, and **Doctor** managing appointments through the **Calendar** entity. The **Appointments** entity handles details of individual appointments, while the **Calendar** entity tracks a doctor's schedule, linking back to **Doctor** and **Appointments**.
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/ERD.png)
 #  User Interface Design
-## Wireframes
+### Wireframes
 <img width="448" alt="Screenshot 2024-05-18 at 10 19 01 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/c2fd1c5b-8eee-4343-9ced-1eaf048e72d5">
 <img width="488" alt="Screenshot 2024-05-18 at 10 22 08 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/b312ba8a-4f65-4075-b40f-b0c7d461547b">
 <img width="488" alt="Screenshot 2024-05-18 at 10 29 44 AM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/f912b32a-44f1-4c87-8f65-782d14159f31">
 
 <img width="582" alt="Screenshot 2024-05-17 at 4 40 46 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/9d15f4d9-e7a8-411c-8787-97260c86284b">
 
-## UI components 
-### UI for Doctors
+### UI components 
+#### UI for Doctors
 
 <img width="291" alt="Screenshot 2024-05-01 at 11 48 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/f06544c9-d532-4fb2-ac6e-e71e355ef47d">
 <img width="291" alt="Screenshot 2024-05-01 at 11 48 08 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/318e4ceb-c3bd-4ef6-9b68-d043f1599f06">
@@ -65,7 +65,7 @@ In the ERD (Entity-Relationship Diagram) representing an Appointment Booking Sys
 
 
 
-### UI for Patients
+#### UI for Patients
 
 
 <img width="291" alt="Screenshot 2024-05-01 at 11 48 01 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/e077db7f-6ade-41be-9605-02934981887b">
@@ -83,7 +83,7 @@ In the ERD (Entity-Relationship Diagram) representing an Appointment Booking Sys
 
 
 #  Dependencies
-### Calendrer API:
+#### Calendrer API:
 
 The Google Calendar API is a RESTful API that can be accessed through explicit HTTP calls or using the Google Client Libraries. The API exposes most of the features available in the Google Calendar Web interface.
 
