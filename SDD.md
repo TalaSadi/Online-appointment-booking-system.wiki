@@ -12,7 +12,8 @@ The scope of an online appointment booking system includes streamlining the sche
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/WhatsApp%20Image%202024-05-20%20at%206.44.16%20PM.jpeg)
 
 # Components
-   ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/class.png)
+This class diagram represents the structure of an Appointment Booking System. The `User` class includes attributes like `userId`, `name`, and `email`, and methods for `signUp` and `logIn`. The `Patient` and `Doctor` classes inherit from `User`, with `Patient` having methods for viewing and reserving appointments, and `Doctor` managing appointments through the `Calendar`. The `Appointments` class handles details of individual appointments, while the `Calendar` class manages a doctor's schedule, linking back to `Doctor` and `Appointments`.
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/class.png)
 
 # Interaction
    ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq2.PNG)
