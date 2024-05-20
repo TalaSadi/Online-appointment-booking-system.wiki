@@ -206,23 +206,21 @@ or you can press see all to see all doctors.
 
 
 # Troubleshooting and FAQs
- **1. How do I register for an account?**
-    To register for an account
-
+ **1. How do I Sign up?**
 1.  install the Application 
-2. press on sign up 
-3. fill in the required personal information, (such as your name, email 
+2.  press on sign up 
+3.  fill in the required personal information, (such as your name, email 
  address, phone number, and create a password).
 
  **2.How do I book an appointment?**
-(checkkkkkkkkkkkkkkk++ referred above+linkkk)
- 1. Log in into your account
- 2. navigate to the appointment booking section.
- Select your preferred doctor, choose an available date and time, 
- 3.confirm your booking. 
- 4.You will receive a confirmation notification
 
-## 4. How do I find a specific doctor?(checkkkkkkkkkkkkkkk++ referred above)
+1. Log in into your account
+2. navigate to the appointment booking section.
+ Select your preferred doctor, choose an available date and time, 
+3.confirm your booking. 
+4.You will receive a confirmation notification
+
+ **3. How do I find a specific doctor?
 Answer: Use the search function on the booking page to find a specific doctor by entering their name, specialty, or location. You can also browse through a list of doctors and filter by specialty or availability.
 
 # Tips and Best Practices
