@@ -16,7 +16,8 @@ This class diagram represents the structure of an Appointment Booking System. Th
 ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/class.png)
 
 # Interaction
-   ![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq2.PNG)
+In the sequence diagram for the "Reserve Appointment" use case, the patient begins by logging into the system, which sends an authentication request. Upon successful authentication, the patient chooses a doctor. The system queries the database to retrieve the doctor's information, which is then displayed to the patient. The patient proceeds to reserve an appointment, triggering an update query in the database. Once the database confirms the update, the online booking system notifies the doctor of the new appointment.
+![](https://github.com/TalaSadi/Online-appointment-booking-system/blob/main/seq2.PNG)
 
 
 # Design Patterns and principles
