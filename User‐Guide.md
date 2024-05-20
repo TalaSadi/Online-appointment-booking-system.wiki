@@ -15,6 +15,8 @@ Healthcare providers who use the system to manage their appointment schedules. T
 # Features and Functionality
 ## How to Sign Up:
 1. Click on Sign Up button
+<img width="213" alt="Screenshot 2024-05-20 at 12 05 33 PM" src="https://github.com/TalaSadi/Online-appointment-booking-system/assets/163130791/37fbf6f4-d6e8-4d08-a2b0-7aa94f73408b">
+
 
 
 
